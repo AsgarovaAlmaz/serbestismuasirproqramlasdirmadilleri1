@@ -1,0 +1,9 @@
+﻿PRD-0001|Samsung Galaxy A54|Elektronika|ədəd|A-01|25|10|520|640|Samsung Azərbaycan|
+PRD-0002|Logitech klaviatura K120|Elektronika|ədəd|A-03|8|10|28|39|Baku Electronics|
+PRD-0003|Düyü Basmati|Ərzaq|kq|B-02|300|50|2.4|3.2|Aqro Plus|
+PRD-0004|Günəbaxan yağı 5 L|Ərzaq|ədəd|B-04|0|20|11.5|14|Aqro Plus|
+PRD-0005|Kişi köynəyi|Geyim|ədəd|C-05|60|15|14|25|Moda Tekstil|
+PRD-0006|A4 kağız (500 vərəq)|Kanselyariya|qutu|D-01|41|20|6.8|9.5|Ofis Dünyası|
+PRD-0007|Tozsoran Bosch|Məişət|ədəd|E-02|12|5|180|249|Bosch Servis|
+PRD-0008|Əl yuyan maye|Məişət|litr|E-07|15|20|1.9|3.5|Təmiz Ev|
+PRD-0012|Əl yuyan maye|Məişət|litr|E-07|15|20|1.9|3.5|Təmiz Ev|

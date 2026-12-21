@@ -1,0 +1,9 @@
+C:\Users\user\Downloads\AnbarIdareetme\AnbarIdareetme\bin\Debug\AnbarIdareetme.exe.config
+C:\Users\user\Downloads\AnbarIdareetme\AnbarIdareetme\bin\Debug\AnbarIdareetme.exe
+C:\Users\user\Downloads\AnbarIdareetme\AnbarIdareetme\bin\Debug\AnbarIdareetme.pdb
+C:\Users\user\Downloads\AnbarIdareetme\AnbarIdareetme\obj\Debug\AnbarIdareetme.csproj.AssemblyReference.cache
+C:\Users\user\Downloads\AnbarIdareetme\AnbarIdareetme\obj\Debug\AnbarIdareetme.Form1.resources
+C:\Users\user\Downloads\AnbarIdareetme\AnbarIdareetme\obj\Debug\AnbarIdareetme.csproj.GenerateResource.cache
+C:\Users\user\Downloads\AnbarIdareetme\AnbarIdareetme\obj\Debug\AnbarIdareetme.csproj.CoreCompileInputs.cache
+C:\Users\user\Downloads\AnbarIdareetme\AnbarIdareetme\obj\Debug\AnbarIdareetme.exe
+C:\Users\user\Downloads\AnbarIdareetme\AnbarIdareetme\obj\Debug\AnbarIdareetme.pdb
